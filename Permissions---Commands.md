@@ -11,7 +11,7 @@
 * /spawn
 * /playtime
 * /playtimetop
-** Punishment notifications (mute, kick, jail, ban)
+  * Punishment notifications (mute, kick, jail, ban)
 # Freshie Rank
 * /ignore
 * /seen
