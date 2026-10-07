@@ -16,7 +16,6 @@ For example:
 ***
 
 This is all in an attempt to slow down the gameplay, keep people close and interested in playing.
-
 If you would prefer zipping around the server and rushing to gather endgame items, I wouldn't suggest this server for you.
 
 I made this server for a couple small friend groups I'm in and would like for everyone to get to know each other and have fun!
