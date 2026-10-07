@@ -28,8 +28,8 @@
 * /nick (color, format, rgb)
 * /skull
 * /sit
-* /imageframe (create, animated, clone, delete, get, info, list, 
-  * marker, overlay, playback, preference, refresh, select, setaccess)
+* /imageframe (create, animated, clone, delete, get, info, list, marker, 
+  * overlay, playback, preference, refresh, select, setaccess)
 # Booster
 * Discord Nitro related permissions
 # Donator
