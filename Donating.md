@@ -8,7 +8,7 @@ I pay $8 usd per month for our 8gb server and I’m happy to pay that indefinite
 
 However, if we need more ram or better processer, maybe custom developed plugins, maps, cosmetics, etc.. That will have to come from community donations.
 
-ALL DONATIONS WILL BE SPENT ON THE SERVER OR DONATED TO CHARITY
+## ALL DONATIONS WILL BE SPENT ON THE SERVER OR DONATED TO CHARITY
 
 I will not be taking any money for this, it's just my hobby. However, if it grows, there is a limit to what I can provide for free.. ie the $8-10 per month. 
 I will release a monthly ⁠reports with our current conditions and direction we are heading.
