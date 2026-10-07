@@ -1,5 +1,5 @@
 # Welcome to the OLD-MC wiki!
-## A retirement home for our aging Minecraft community
+'A retirement home for our aging Minecraft community'
 We are an 18+ server focused on player interaction and building a tight-knit community.
 
 ***
