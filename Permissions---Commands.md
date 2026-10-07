@@ -11,7 +11,7 @@
 * /spawn
 * /playtime
 * /playtimetop
-  * Punishment notifications (mute, kick, jail, ban)
+* Punishment notifications (mute, kick, jail, ban)
 # Freshie Rank
 * /ignore
 * /seen
@@ -29,7 +29,7 @@
 * /skull
 * /sit
 * /imageframe (create, animated, clone, delete, get, info, list, 
-* marker, overlay, playback, preference, refresh, select, setaccess)
+  * marker, overlay, playback, preference, refresh, select, setaccess)
 # Booster
 * Discord Nitro related permissions
 # Donator
