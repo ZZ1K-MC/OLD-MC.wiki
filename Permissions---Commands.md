@@ -16,6 +16,7 @@
 * /seen
 * /suicide
 * /warp (North, South, East, West & MovieTheater)
+* Punishment notifications (mute, kick, jail, ban)
 # Member Rank
 * AxShulkers (No command, open shulkers from inventory)
 * /hat
